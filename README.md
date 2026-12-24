@@ -246,12 +246,8 @@ Antes de utilizar em um servidor público ou de produção, considere os seguint
 
 Esses pontos são importantes para evitar inconsistências durante partidas competitivas.
 
-## Licença
-
-Defina aqui a licença escolhida para a publicação do projeto no GitHub.
-
 ## Créditos
 
-**Desenvolvimento:** Erick deploy & Mix Team
+**Desenvolvimento:** Erick deploy
 
 Perfil: https://steamcommunity.com/id/Erickdeployzin/
