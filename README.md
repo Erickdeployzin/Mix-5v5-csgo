@@ -2,15 +2,6 @@
 
 Plugin SourceMod desenvolvido para gerenciar partidas competitivas 5x5 no CS:GO Legacy, com sistema de READY, balanceamento de equipes, votação, pausa, transferência de dinheiro, preferências de armas e gravação de demos GOTV.
 
-## Informações
-
-- **Nome:** Mix Competitivo 5x5
-- **Versão:** 1.2
-- **Desenvolvedor:** Erick deploy & Mix Team
-- **Jogo:** CS:GO Legacy
-- **Framework:** SourceMod
-- **Linguagem:** SourcePawn
-
 ## Funcionalidades
 
 ### Sistema de READY
