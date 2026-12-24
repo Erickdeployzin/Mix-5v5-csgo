@@ -5,7 +5,7 @@ Plugin SourceMod desenvolvido para gerenciar partidas competitivas 5x5 no CS:GO 
 ## Informações
 
 - **Nome:** Mix Competitivo 5x5
-- **Versão:** 2.8
+- **Versão:** 1.2
 - **Desenvolvedor:** Erick deploy & Mix Team
 - **Jogo:** CS:GO Legacy
 - **Framework:** SourceMod
